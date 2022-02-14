@@ -3,10 +3,8 @@
 - `GET /api/users/:id` - returns user's information
 - `POST /api/users` - creates user
 - `POST /api/users/:id/friend` - creates a friend request or accepts a friend request
-
-### `session`
-- `POST /api/session` - log in
-- `DELETE /api/session` - log out
+- `POST /api/users/session` - log in
+- `DELETE /api/users/session` - log out
 
 ### `conversations`
 - `GET /api/conversations` - returns all conversations the logged in user is a part of
