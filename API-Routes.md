@@ -17,7 +17,7 @@
 - `POST /api/servers` - creates server
 - `PUT /api/servers/:id` - edits server
 - `DELETE /api/servers/:id` - deletes server
-
+- `GET /api/servers/suggested` - returns suggestions of existing servers to join
 ### `channels`
 - `GET /api/channels/:id` - returns channel
 - `GET /api/channels/:channel_id/messages` - returns messages
