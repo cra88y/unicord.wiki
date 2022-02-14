@@ -8,6 +8,17 @@
 | **`created_at`** | datetime | not null |
 | **`updated_at`** | datetime | not null |
 
+### `friendships`
+|Column Name|Data Type|Details|
+|---|---|---|
+| **`id`** | integer | not null, primary key |
+| **`user1_id`** | integer | not null, indexed, foreign key |
+| **`user2_id`** | integer | not null, indexed, foreign key |
+| **`status`** | integer | not null |
+| **`created_at`** | datetime | not null |
+| **`updated_at`** | datetime | not null |
+- `user1_id` and `user2_id` reference `users` table
+
 ### `conversations`
 |Column Name|Data Type|Details|
 |---|---|---|
@@ -49,17 +60,6 @@
 - `chat_type` is servers and private conversations
 - `chat_id` references `servers` or `conversations` tables
 - `user_id` references `users` table
-
-### `friendships`
-|Column Name|Data Type|Details|
-|---|---|---|
-| **`id`** | integer | not null, primary key |
-| **`user1_id`** | integer | not null, indexed, foreign key |
-| **`user2_id`** | integer | not null, indexed, foreign key |
-| **`status`** | integer | not null |
-| **`created_at`** | datetime | not null |
-| **`updated_at`** | datetime | not null |
-- `user1_id` and `user2_id` reference `users` table
 
 ### `messages`
 |Column Name|Data Type|Details|
