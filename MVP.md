@@ -26,7 +26,7 @@ R: I want to be able to view the private conversations I created or have been ad
   
 Server   
 As a current user, logged-in user...  
-* A "server" is a user created space that can hold many created text channels, where users that have joined the server can group message.  
+~A "server" is a user created space that can hold many created text channels, where users that have joined the server can group message.  
   
 C: I want to be able to create a server.  
 R: I want to be able to see servers I'm a part of and also find more to join.  
