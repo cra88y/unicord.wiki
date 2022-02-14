@@ -2,7 +2,7 @@
 ### `users`
 - `GET /api/users/:id` - returns user's information
 - `POST /api/users` - creates user
-- `POST /api/users/:id/friend` - creates a friend request or accepts a friend request
+- `POST /api/users/:id/friend` - creates a friend request or accepts an existing friend request
 - `POST /api/users/session` - log in
 - `DELETE /api/users/session` - log out
 
