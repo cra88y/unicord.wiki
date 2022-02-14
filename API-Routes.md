@@ -7,7 +7,7 @@
 - `DELETE /api/users/session` - log out
 
 ### `conversations`
-- `GET /api/conversations` - returns all conversations the logged in user is a member of
+- `GET /api/conversations` - returns all private conversations the logged in user is a member of
 - `POST /api/conversations` - creates conversation
 - `PUT /api/conversations/:id` - edits conversation
 - `DELETE /api/conversations/:id` - deletes conversation
