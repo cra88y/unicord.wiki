@@ -33,5 +33,5 @@
 - `DELETE /api/messages/:id` - deletes message
 
 ### `memberships`
-- `POST /api/users` - creates membership
+- `POST /api/memberships` - creates membership
 - `DELETE /api/memberships/:id` - deletes membership
